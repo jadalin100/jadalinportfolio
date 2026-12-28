@@ -87,6 +87,8 @@ section { padding-top: clamp(4rem, 10vw, 7rem); }
 .photo figcaption { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; gap: .2rem; padding: 1rem; border: 1.5px dashed color-mix(in srgb, var(--ink) 35%, transparent); border-radius: inherit; font-size: .9rem; }
 .photo figcaption b { font-weight: 500; }
 .photo figcaption span { font-size: .78rem; overflow-wrap: anywhere; }
+.photo small { position: absolute; right: .5rem; bottom: .5rem; padding: .15rem .5rem; border-radius: 99px; font-size: .7rem; background: color-mix(in srgb, var(--paper) 88%, transparent); color: var(--ink); }
+.photo small[hidden] { display: none; }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .portrait { aspect-ratio: 4 / 5; }
 
