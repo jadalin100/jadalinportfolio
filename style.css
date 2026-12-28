@@ -92,7 +92,6 @@ section { padding-top: clamp(4rem, 10vw, 7rem); }
 .photo[data-file="hiccc"] img.logo { padding: 3%; }
 .photo[data-file="degidal-lab.jpg"] { background: #7d6ba8; }
 .photo[data-file="degidal-lab.jpg"] img, .photo[data-file="accomplished.jpg"] img { object-fit: contain; }
-.photo[data-file="singh-lab.jpg"] img { object-position: 50% 15%; }
 .photo[data-file="career-canvas.jpg"] img, .photo[data-file="rebels-for-mda.jpg"] img, .photo[data-file="lawnbalance.jpg"] img { object-position: top; }
 .portrait { aspect-ratio: 4 / 5; }
 
@@ -133,8 +132,10 @@ section { padding-top: clamp(4rem, 10vw, 7rem); }
 .page .pics { flex: 1; min-height: 0; display: flex; gap: 10px; margin: 8px 0; }
 .page .pics img { flex: 1 1 0; min-width: 0; height: 100%; border-radius: 10px; object-fit: cover; }
 .page .pics img.logo { object-fit: contain; background: #fff; padding: 8px; border: 1px solid rgba(44, 42, 53, .12); }
-.page .pics img[src$="deca-first.jpg"], .page .pics img[src$="lisc-plaque.jpg"] { object-position: 50% 20%; }
-.page .pics img[src$="lisef-board.jpg"] { object-position: 22% 50%; }
+.page .pics img[src$="deca-first.jpg"] { object-position: 50% 20%; }
+.page .pics img[src$="nationals.jpg"] { object-position: 50% 14%; }
+.page .pics img[src$="neurips.jpg"] { object-position: 18% 50%; }
+.page .pics img[src$="aime.jpg"] { object-position: 60% 50%; }
 .page .when { margin: 0; line-height: 32px; color: #625d6d; }
 .page .more { margin: 0; line-height: 32px; }
 .page .more a { color: #2c2a35; font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--tint) 60%, #6d6878); text-decoration-thickness: 2px; text-underline-offset: 4px; }
@@ -162,9 +163,9 @@ footer { max-width: 1240px; margin: clamp(4rem, 10vw, 7rem) auto 0; padding: 1.4
 
 @media (max-width: 900px) {
   .two { grid-template-columns: 1fr; }
-  .strip { grid-template-columns: 1fr 1fr; }
-  .strip .photo { height: 190px; }
-  .strip .photo:last-child { grid-column: 1 / -1; }
+  .strip { grid-template-columns: 1fr; }
+  .strip .photo { height: auto; aspect-ratio: 4 / 3; }
+  .strip .photo img { object-position: 50% 0; }
   .top { flex-direction: column; align-items: flex-start; gap: .2rem; padding-block: .7rem; }
   .top nav { max-width: 100%; }
   body:not(.past) .mark { display: none; }
