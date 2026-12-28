@@ -1,2 +1,2 @@
-Save each real photo here under its file name (for example singh-lab.jpg). The names match the files in stock/.
-The site picks it up on the next reload and drops the filler. Photos are cropped to fit, so keep the subject near the middle.
+Pictures for the site. Which picture goes where is set in ../build.py.
+To swap one, replace the file and keep its name. Photos are cropped to fit, so keep the subject near the middle.
